@@ -1,0 +1,326 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+    background: #0f172a;
+    color: #e2e8f0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.dashboard-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.header-right {
+    display: flex;
+    gap: 10px;
+}
+
+/* NAV BUTTON */
+.nav-btn {
+    padding: 6px 14px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.2s;
+}
+
+.nav-btn:hover {
+    transform: scale(1.05);
+}
+
+/* LOGOUT */
+.logout-small {
+    padding: 6px 12px;
+    background: #ef4444;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* =========================
+   CARD (GLASS UI)
+========================= */
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(14px);
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 20px;
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* =========================
+   SUMMARY GRID
+========================= */
+.summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.summary .card {
+    text-align: center;
+}
+
+.summary h3 {
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.summary p {
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255,255,255,0.06);
+    color: white;
+    outline: none;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+button {
+    padding: 10px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0,114,255,0.4);
+}
+
+/* =========================
+   ROW INPUT GROUP
+========================= */
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+/* =========================
+   QUICK BUTTONS
+========================= */
+#quickButtons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.quick-btn {
+    padding: 8px 14px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 0.9rem;
+}
+
+.quick-btn:hover {
+    transform: scale(1.08);
+}
+
+/* =========================
+   STATUS COLORS
+========================= */
+.green { color: #22c55e; }
+.yellow { color: #facc15; }
+.red { color: #ef4444; }
+
+/* =========================
+   AI CHAT BOX
+========================= */
+.ai-chat {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ai-message {
+    background: rgba(0,114,255,0.15);
+    padding: 10px 14px;
+    border-radius: 12px;
+    max-width: 80%;
+}
+
+/* =========================
+   HISTORY FILTER (DATE CHIPS)
+========================= */
+.date-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.date-chip {
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.08);
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 0.8rem;
+}
+
+.date-chip.active {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+.date-chip:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   HISTORY LIST
+========================= */
+li {
+    background: rgba(255,255,255,0.05);
+    padding: 10px;
+    border-radius: 10px;
+    margin: 8px 0;
+}
+
+/* =========================
+   SAVING BADGES
+========================= */
+#savingRewards div {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    padding: 10px;
+    border-radius: 10px;
+    margin: 6px 0;
+    color: white;
+    font-weight: bold;
+}
+
+/* =========================
+   PROGRESS BAR (REWARDS)
+========================= */
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+#progressFill {
+    height: 100%;
+    width: 0%;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    transition: 0.4s;
+}
+/* =========================
+   REWARDS PAGE ENHANCEMENTS
+========================= */
+
+/* CENTER CARD */
+.center {
+    text-align: center;
+}
+
+/* BIG NUMBER */
+.big-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* BADGE LIST */
+#unlocked li {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOCKED */
+#locked li {
+    opacity: 0.6;
+}
+
+/* CLAIM BUTTON */
+.claim-btn {
+    padding: 6px 12px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.claim-btn:hover {
+    transform: scale(1.1);
+}
+
+/* CLAIMED BADGE */
+.claimed-badge {
+    color: #22c55e;
+    font-weight: bold;
+    animation: glow 1s infinite alternate;
+}
+
+/* BURST EFFECT */
+.claim-burst {
+    animation: burst 0.4s ease;
+}
+
+@keyframes burst {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.4); }
+    100% { transform: scale(1); }
+}
+
+/* GLOW EFFECT */
+@keyframes glow {
+    from { text-shadow: 0 0 5px #22c55e; }
+    to { text-shadow: 0 0 15px #22c55e; }
+}

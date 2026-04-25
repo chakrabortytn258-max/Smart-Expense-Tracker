@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- HEADER -->
+    <header>
+        <h1>💸 Smart Expense Tracker</h1>
+        <div class="header-right">
+            <a href="rewards.html" class="nav-btn">🏆 Rewards</a>
+            <a href="index.html" onclick="logoutUser()" class="logout-small">Logout</a>
+        </div>
+    </header>
+
+    <!-- ===================== -->
+    <!-- SETUP SECTION -->
+    <!-- ===================== -->
+    <div id="setupSection" class="card">
+
+        <h2>⚙️ Setup Budget</h2>
+
+        <input type="number" id="monthlyBudget" placeholder="Monthly Budget ₹">
+        <input type="number" id="savingsGoal" placeholder="Savings Goal ₹">
+
+        <!-- FIXED -->
+        <h3>🏠 Fixed Expenses</h3>
+        <div id="fixedContainer">
+            <div class="row">
+                <input type="text" class="fixedName" placeholder="Rent">
+                <input type="number" class="fixedAmount" placeholder="₹">
+            </div>
+        </div>
+
+        <button id="addFixed">+ Add More</button>
+
+        <!-- HABITS -->
+        <h3>⚡ Daily Habits</h3>
+        <div id="habitContainer">
+            <div class="row">
+                <input type="text" class="habitName" placeholder="Tea">
+                <input type="number" class="habitAmount" placeholder="₹">
+            </div>
+        </div>
+
+        <button id="addHabit">+ Add More</button>
+
+        <button id="saveSetup">Save Setup</button>
+    </div>
+
+    <!-- ===================== -->
+    <!-- DASHBOARD -->
+    <!-- ===================== -->
+    <div id="dashboardSection" style="display:none;">
+
+        <!-- SUMMARY -->
+        <div class="summary">
+            <div class="card">
+                <h3>💰 Budget</h3>
+                <p id="budgetDisplay"></p>
+            </div>
+
+            <div class="card">
+                <h3>🏠 Fixed</h3>
+                <p id="fixedDisplay"></p>
+            </div>
+
+            <div class="card">
+                <h3>📅 Daily Limit</h3>
+                <p id="dailyLimitDisplay"></p>
+            </div>
+
+            <div class="card">
+                <h3>⚠️ Remaining</h3>
+                <p id="remainingDisplay"></p>
+            </div>
+        </div>
+
+        <!-- QUICK ADD -->
+        <div class="card">
+            <h2>⚡ Quick Add</h2>
+
+            <div id="quickButtons"></div>
+
+            <input type="number" id="expenseAmount" placeholder="Other Expense ₹">
+            <button id="addExpense">Add Expense</button>
+        </div>
+
+        <!-- STATUS -->
+        <div class="card">
+            <h2>📊 Status</h2>
+            <p id="statusMessage"></p>
+        </div>
+
+        <!-- AI -->
+        <div class="card">
+            <h2>🤖 Smart Suggestions</h2>
+            <div id="aiSuggestions" class="ai-chat"></div>
+        </div>
+
+        <!-- HISTORY FILTER -->
+        <div class="card">
+            <h2>📅 History</h2>
+
+            <!-- DATE FILTER CHIPS -->
+            <div id="historyDates" class="date-chips"></div>
+
+            <!-- LIST -->
+            <ul id="historyList"></ul>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- JS -->
+<script src="dashboard.js"></script>
+
+<!-- LOGOUT -->
+<script>
+function logoutUser() {
+    localStorage.removeItem("loggedInUser");
+    sessionStorage.setItem("justLoggedOut", "true");
+}
+</script>
+
+</body>
+</html>
